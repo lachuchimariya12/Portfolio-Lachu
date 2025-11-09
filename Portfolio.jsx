@@ -1,0 +1,1 @@
+// Portfolio React code placeholder, replaced by Lachhu's real code in production
